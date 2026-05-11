@@ -1,0 +1,15 @@
+{
+  "name": "ai-code-review-bot",
+  "version": "1.0.0",
+  "description": "AI code review bot for GitHub with a web interface.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  }
+}
